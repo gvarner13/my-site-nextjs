@@ -1,6 +1,6 @@
-import Image from "next/image";
 import NoiseBackground from "../../components/ui/background-noise";
 import Navbar from "../../components/ui/navbar";
+import ParallaxImage from "../../components/ui/parallax-image";
 
 export default function Photos() {
   return (
@@ -11,7 +11,7 @@ export default function Photos() {
       <NoiseBackground />
       <main className="flex flex-col items-center w-full flex-1 text-center">
         <Navbar />
-        <Image
+        <ParallaxImage
           src="/IMG_9071.jpeg"
           alt="Antalope Canyon"
           width={500}
