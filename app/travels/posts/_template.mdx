@@ -1,0 +1,30 @@
+---
+# Files starting with "_" are ignored by the site. Copy this file to app/travels/posts/YYYY-MM-place.mdx (the file name is the URL slug),
+# import photos with `pnpm travel:photos YYYY-MM-place <folder>`, then set draft: false.
+title: "Trip title"
+startDate: "2025-01"          # YYYY-MM or YYYY-MM-DD (quote it)
+endDate: "2025-01"            # optional
+summary: "One-line teaser shown on the travels index card."
+cover: "/images/travels/2025-09-antelope-canyon/antelope-canyon.jpg"
+coverAlt: "Describe the cover photo"
+places:
+  - name: "Place name"
+    region: "State or region"
+    country: "Country"
+    lat: 0
+    lng: 0
+draft: true
+---
+
+Write about the trip here.
+
+<Photo
+  src="/images/travels/2025-09-antelope-canyon/antelope-canyon.jpg"
+  alt="Describe what is in the photo"
+  caption="Optional caption"
+/>
+
+<PhotoPair>
+  <Photo src="/images/travels/2025-09-antelope-canyon/antelope-canyon.jpg" alt="Left photo" />
+  <Photo src="/images/travels/2025-09-antelope-canyon/antelope-canyon.jpg" alt="Right photo" />
+</PhotoPair>
