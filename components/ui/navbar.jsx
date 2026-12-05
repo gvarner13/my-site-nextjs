@@ -3,14 +3,19 @@ import { GitIcon } from "../icons/git-icon";
 import { XIcon } from "../icons/x-icon";
 import { TablerCamera } from "../icons/camera-icon";
 import { TablerPlaneTilt } from "../icons/plane-icon";
+import GameboyFace from "./gameboy-face";
 
 export default function Navbar() {
   return (
     <div className="flex justify-between w-full mt-2 p-8">
       <div className="flex items-center">
         <div className="ml-3">
-          <Link href="/" className="dark:text-gray-100">
-            GV
+          <Link
+            href="/"
+            aria-label="Gary Varner — home"
+            className="block transition-transform duration-200 hover:-translate-y-0.5 hover:-rotate-3"
+          >
+            <GameboyFace />
           </Link>
         </div>
       </div>
