@@ -1,0 +1,29 @@
+---
+title: "garyvarner.me"
+date: "2026-01"
+description: "My personal site built with Next.js, Tailwind CSS, and MDX for writing about projects, travels, and notes on building for the web."
+status: "Active"
+tags:
+  - "Next.js"
+  - "TypeScript"
+  - "Tailwind CSS"
+  - "MDX"
+url: "https://garyvarner.me"
+repo: "https://github.com/gvarner13/my-site-nextjs"
+featured: true
+draft: false
+---
+
+This site is my playground on the web — a place to share projects I am tinkering with, trip notes and photos, and occasional blog posts.
+
+## How it works
+
+Everything is built on the Next.js App Router with file-based MDX content so adding a new blog post, trip, or project is just dropping a Markdown file into the repo.
+
+- **Blog & Projects:** Markdown/MDX files with YAML frontmatter compiled via `next-mdx-remote`, plus generated Open Graph images for each entry.
+- **Travels & Photos:** Trip pages with `next/image` optimization, EXIF-stripping photo imports, and WebGPU depth parallax powered by `img-auto-parallax`.
+- **Styling:** Tailwind CSS over a subtle animated noise background.
+
+## Why keep it file-based
+
+Keeping posts and projects in Git means no CMS to maintain, easy previews for drafts during local development, and fast static builds.
