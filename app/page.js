@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import NoiseBackground from "../components/ui/background-noise";
 import Navbar from "../components/ui/navbar";
+import styles from "./page.module.css";
 
 export default function Home() {
   useEffect(() => {
@@ -31,7 +32,9 @@ export default function Home() {
       <main className="flex flex-col items-center w-full flex-1 text-center">
         {/* Nav section */}
         <Navbar />
-        <div className="mt-20 text-left px-4 max-w-2xl [&_a]:hover:underline [&_a]:decoration-pink-500 [&_a]:underline-offset-4 [&_a]:dark:text-gray-100 [&_a]:font-semibold">
+        <div
+          className={`${styles.intro} mt-20 text-left px-4 max-w-2xl [&_a]:dark:text-gray-100 [&_a]:font-semibold`}
+        >
           <p className="dark:text-gray-300 py-4">
             Hey! I’m Gary Varner, an obsessed tinkerer with crazy ideas and good
             espresso.

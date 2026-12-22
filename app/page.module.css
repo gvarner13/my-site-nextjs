@@ -1,0 +1,32 @@
+.intro a {
+  position: relative;
+  white-space: nowrap;
+}
+
+.intro a::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -3px;
+  height: 3px;
+  background: var(--color-pink-500);
+  mask: url("./underline-noise.svg") repeat-x;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.intro a:focus-visible::after {
+  opacity: 1;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .intro a:hover::after {
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .intro a::after {
+      transition: opacity 150ms ease;
+    }
+  }
+}
